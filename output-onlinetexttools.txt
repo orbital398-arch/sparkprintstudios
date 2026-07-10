@@ -1,0 +1,172 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;rect width='100' height='100' rx='16' fill='%232E5BFF'/&gt;&lt;text y='.9em' font-size='70' x='12'&gt;✦&lt;/text&gt;&lt;/svg&gt;" rel="icon" type="image/svg+xml"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+Sparkprint Studios
+</title>
+<meta content="Sparkprint Studios offers high-quality, affordable digital design services for personal and business needs. From custom logos and invitations to professional posters and slideshows, we turn your ideas into stunning digital reality." name="description"/>
+<meta content="digital design, e-cards, posters, logos, invitations, slideshows, Canada, affordable design, Sparkprint Studios" name="keywords"/>
+<meta content="Sparkprint Studios" property="og:title"/>
+<meta content="Sparkprint Studios offers high-quality, affordable digital design services for personal and business needs. From custom logos and invitations to professional posters and slideshows, we turn your ideas into stunning digital reality." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Sparkprint Studios" name="twitter:title"/>
+<meta content="Sparkprint Studios offers high-quality, affordable digital design services for personal and business needs. From custom logos and invitations to professional posters and slideshows, we turn your ideas into stunning digital reality." name="twitter:description"/>
+<script crossorigin="" src="/assets/index-BgxuMzcD.js" type="module">
+</script>
+<link crossorigin="" href="/assets/index-DSQeg-ZT.css" rel="stylesheet"/>
+<script type="module">
+if (window.self === window.top) {
+let lastPath = "";
+function getPageNameFromPath(path) {
+const segments = path.split("/").filter(Boolean);
+return segments[0] || null;
+
+function trackPageView() {
+const path = window.location.pathname;
+if (path === lastPath) return;
+lastPath = path;
+const pageName = getPageNameFromPath(path) || "home";
+const appId = "6a4b22d604b1f0da010d95db";
+if (!appId) return;
+fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+method: "POST",
+catch(() => {});
+
+const originalPushState = history.pushState.bind(history);
+history.pushState = function (...args) {
+originalPushState(...args);
+trackPageView();
+;
+const originalReplaceState = history.replaceState.bind(history);
+history.replaceState = function (...args) {
+originalReplaceState(...args);
+trackPageView();
+;
+window.addEventListener("popstate", trackPageView);
+trackPageView();
+
+</script>
+<meta content="https://media.base44.com/images/public/6a4b22d604b1f0da010d95db/4088b4efd_IMG_0098.jpeg/v1/fill/w_1200,h_630/4088b4efd_IMG_0098.jpeg" property="og:image"/>
+<meta content="https://spark-print-hub.base44.app" property="og:url"/>
+<meta content="Sparkprint Studios" property="og:site_name"/>
+<meta content="https://media.base44.com/images/public/6a4b22d604b1f0da010d95db/4088b4efd_IMG_0098.jpeg/v1/fill/w_1200,h_630/4088b4efd_IMG_0098.jpeg" name="twitter:image"/>
+<meta content="https://spark-print-hub.base44.app" name="twitter:url"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="black" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Sparkprint Studios" name="apple-mobile-web-app-title"/>
+<link href="https://spark-print-hub.base44.app" rel="canonical"/>
+<script data-seo-source="builder" type="application/ld+json">
+{"name": "Sparkprint Studios", "@context": "https://schema.org", "@type": "WebSite", "url": "https://spark-print-hub.base44.app"}
+</script>
+<script data-seo-source="builder" type="application/ld+json">
+{"name": "Sparkprint Studios", "logo": "https://media.base44.com/images/public/6a4b22d604b1f0da010d95db/8763827c9_logo.png", "@context": "https://schema.org", "@type": "Organization", "url": "https://spark-print-hub.base44.app"}
+</script>
+<script async="true" data-app-id="6a4b22d604b1f0da010d95db" data-platform-url="https://app.base44.com" src="/static/js/badge.js">
+</script>
+</head>
+<body>
+<div id="root">
+<div data-seo-source="builder" id="seo-snapshot" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">
+<main>
+<header>
+<h1>
+Sparkprint Studios
+</h1>
+<p>
+Sparkprint Studios offers high-quality, affordable digital design services for personal and business needs. From custom logos and invitations to professional posters and slideshows, we turn your ideas into stunning digital reality.
+</p>
+</header>
+<nav aria-label="Pages">
+<h2>
+Pages
+</h2>
+<ul>
+<li>
+<a href="/Register">
+Register
+</a>
+— Register on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/ResetPassword">
+Reset Password
+</a>
+— Reset Password on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/social">
+Social Media
+</a>
+— Social Media on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/about">
+About
+</a>
+— About on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/services">
+Services
+</a>
+— Services on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/portfolio">
+Portfolio
+</a>
+— Portfolio on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/ForgotPassword">
+Forgot Password
+</a>
+— Forgot Password on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/contact">
+Contact
+</a>
+— Contact on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/track">
+Order Tracker
+</a>
+— Order Tracker on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/faq">
+FAQ
+</a>
+— FAQ on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/Login">
+Login
+</a>
+— Login on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/admin">
+Admin
+</a>
+— Admin on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+<li>
+<a href="/booking">
+Booking
+</a>
+— Booking on Sparkprint Studios. Sparkprint Studios offers high-quality, affordable digital design services for p.
+</li>
+</ul>
+</nav>
+</main>
+</div>
+</div>
+</body>
+</html
